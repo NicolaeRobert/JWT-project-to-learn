@@ -1,0 +1,5 @@
+#Avoid the virtual environment 
+venv/
+
+#Avoid the .env file that has the secret for the JWT
+.env

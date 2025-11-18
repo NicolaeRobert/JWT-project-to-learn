@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(234, 235, 224);
+    margin: 0px;
+    height: 100vh;
+}
+main{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.get_info{
+    background-color: rgb(166, 186, 186);
+    border-radius: 25px;
+    border: 1px solid black;
+    height: 150px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
